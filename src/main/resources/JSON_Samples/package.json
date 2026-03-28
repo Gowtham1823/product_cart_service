@@ -1,0 +1,55 @@
+{
+  "id": 4,
+  "userId": "Barry Allen",
+  "cartItems": [
+    {
+      "id": 7,
+      "req_qty": 14,
+      "product": {
+        "productId": 1,
+        "name": "Leather Jacket",
+        "description": "Stylish black leather jacket for men",
+        "price": 120.99,
+        "quantity": 10,
+        "category": {
+          "id": 1,
+          "name": "Fashion"
+        },
+        "available": true
+      }
+    },
+    {
+      "id": 10,
+      "req_qty": 5,
+      "product": {
+        "productId": 2,
+        "name": "Denim Jeans",
+        "description": "Slim fit blue jeans",
+        "price": 45.5,
+        "quantity": 20,
+        "category": {
+          "id": 1,
+          "name": "Fashion"
+        },
+        "available": true
+      }
+    },
+    {
+      "id": 11,
+      "req_qty": 10,
+      "product": {
+        "productId": 5,
+        "name": "Smartphone",
+        "description": "Latest model smartphone with 128GB storage",
+        "price": 699.99,
+        "quantity": 12,
+        "category": {
+          "id": 3,
+          "name": "Electronics"
+        },
+        "available": true
+      }
+    }
+  ],
+  "totalCartPrice": 8921.26
+}

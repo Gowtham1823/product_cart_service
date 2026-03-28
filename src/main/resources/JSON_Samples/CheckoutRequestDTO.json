@@ -1,0 +1,21 @@
+{
+  "userId": "Barry Allen",
+  "cartItems": [
+    {
+      "req_qty": 14,
+      "name": "Leather Jacket",
+      "price": 120.99
+    },
+    {
+      "req_qty": 5,
+      "name": "Denim Jeans",
+      "price": 45.5
+    },
+    {
+      "req_qty": 10,
+      "name": "Smartphone",
+      "price": 699.99
+    }
+  ],
+  "totalCartPrice": 8921.26
+}
